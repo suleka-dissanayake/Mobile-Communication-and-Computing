@@ -1,4 +1,3 @@
-
 import React, { useState } from "react";
 import {
   View,
@@ -10,7 +9,6 @@ import {
   StyleSheet,
 } from "react-native";
 
-// Replace with the examiner's API address.
 const API_URL = "http://172.16.100.244:3000/courses";
 
 export default function HomeScreen({ navigation }) {
