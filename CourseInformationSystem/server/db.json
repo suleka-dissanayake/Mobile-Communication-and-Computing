@@ -1,0 +1,58 @@
+{
+  "courses": [
+    {
+      "id": "1",
+      "code": "IT3133",
+      "name": "Mobile Communication and Computing",
+      "credits": 3,
+      "lecturer": "Sample Lecturer",
+      "semester": 1,
+      "department": "Physical Science"
+    },
+    {
+      "id": "2",
+      "code": "IT3113",
+      "name": "Sample Course: Software Engineering",
+      "credits": 3,
+      "lecturer": "Sample Lecturer",
+      "semester": 1,
+      "department": "Physical Science"
+    },
+    {
+      "id": "3",
+      "code": "IT3122",
+      "name": "Sample Course: Database Systems",
+      "credits": 2,
+      "lecturer": "Sample Lecturer",
+      "semester": 1,
+      "department": "Physical Science"
+    },
+    {
+      "id": "4",
+      "code": "IT3213",
+      "name": "Sample Course: Computer Networks",
+      "credits": 3,
+      "lecturer": "Sample Lecturer",
+      "semester": 2,
+      "department": "Physical Science"
+    },
+    {
+      "id": "5",
+      "code": "IT3222",
+      "name": "Sample Course: Web Technologies",
+      "credits": 2,
+      "lecturer": "Sample Lecturer",
+      "semester": 2,
+      "department": "Physical Science"
+    },
+    {
+      "id": "6",
+      "code": "IT3234",
+      "name": "Sample Course: Group Project",
+      "credits": 4,
+      "lecturer": "Sample Lecturer",
+      "semester": 2,
+      "department": "Physical Science"
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "expo": {
+    "name": "Course Information System",
+    "slug": "course-information-system",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "platforms": ["android", "ios", "web"]
+  }
+}
